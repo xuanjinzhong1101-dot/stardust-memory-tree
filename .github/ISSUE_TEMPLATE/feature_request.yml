@@ -1,0 +1,17 @@
+name: Feature / 功能建议
+description: 提出实际使用中的改进建议
+title: "[Feature] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你遇到了什么需求？
+      description: 先描述使用场景，不需要提供私人素材。
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 你希望怎样改进？
+    validations:
+      required: true

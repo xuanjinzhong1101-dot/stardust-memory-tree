@@ -16,7 +16,7 @@ export function preparePages(output) {
         if (data.length !== bytes || sha256(data) !== expected) throw new Error(`Build asset changed: ${path}`);
         copyPublicFile(join(ROOT, path), join(output, path), path);
     }
-    for (const file of ['index.html', 'offline.html', 'LICENSE', 'THIRD_PARTY_NOTICES.md']) {
+    for (const file of ['index.html', 'offline.html', 'LICENSE', 'THIRD_PARTY_NOTICES.md', 'assets/social-preview.png']) {
         copyPublicFile(join(ROOT, file), join(output, file), file);
     }
     for (const [source, destination] of [

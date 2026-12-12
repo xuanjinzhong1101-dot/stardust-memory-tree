@@ -12,7 +12,7 @@ preparePages(pages);
 const source = join(target, 'source');
 mkdirSync(source, { recursive: true });
 
-const roots = ['.github', 'scripts', 'tests', 'vendor/lucide', 'vendor/video-tree', 'vendor/licenses'];
+const roots = ['.github', 'scripts', 'tests', 'docs', 'vendor/lucide', 'vendor/video-tree', 'vendor/licenses'];
 for (const folder of roots) {
     for (const file of filesIn(join(ROOT, folder))) {
         const label = file.slice(ROOT.length + 1).replaceAll('\\', '/');
@@ -30,7 +30,7 @@ for (const label of [
     '.gitignore', 'package.json', 'LICENSE', 'README.md', 'README.en.md',
     'PUBLISH.md', 'THIRD_PARTY_NOTICES.md', 'Start-ChristmasTree.cmd',
     'index.html', 'offline.html',
-    'assets/video-manifest.json',
+    'assets/video-manifest.json', 'assets/demo.gif', 'assets/preview.jpg', 'assets/social-preview.png',
 ]) copyPublicFile(join(ROOT, label), join(source, label), label);
 const assets = fileList(pages).filter((file) => file.path.startsWith('assets/video/'));
 for (const { path } of assets) copyPublicFile(join(ROOT, path), join(source, path), path);

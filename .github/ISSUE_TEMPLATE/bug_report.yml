@@ -1,0 +1,43 @@
+name: Bug / 兼容性问题
+description: 反馈打不开、卡顿、照片或视频播放问题
+title: "[Bug] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: "请勿上传未脱敏的私人照片、录音或信件。可以使用不包含个人信息的测试素材。"
+  - type: input
+    id: device
+    attributes:
+      label: 设备和浏览器
+      placeholder: "例如：Windows 11 / Edge 版本；或 iPhone / Safari 版本"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: 使用方式
+      options:
+        - GitHub Pages 在线版
+        - 本地服务器
+        - 双击离线 HTML
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 说明点击了哪些按钮、使用了什么媒体格式，以及出现了什么问题。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望结果和实际结果
+    validations:
+      required: true
+  - type: textarea
+    id: errors
+    attributes:
+      label: 错误提示或截图
+      description: 可选。提交前请遮住个人信息，避免上传私人素材。

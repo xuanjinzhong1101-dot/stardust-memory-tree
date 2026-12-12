@@ -104,6 +104,13 @@ html = html.replace('<!DOCTYPE html>', `<!DOCTYPE html><!--\nVideo renderer: Oct
 html = one(html, '<title>Merry Christmas</title>',
     '<title>星光回忆树 · Stardust Memory Tree</title><meta name="local-tree" content="video-reference-v1">',
     'document title');
+html = html.replace('</head>', `<meta property="og:type" content="website">
+<meta property="og:title" content="星光回忆树 · Stardust Memory Tree">
+<meta property="og:description" content="把照片、LIVE 短视频和语音，做成一份可以亲手打开的圣诞回忆。">
+<meta property="og:url" content="https://xuanjinzhong1101-dot.github.io/stardust-memory-tree/">
+<meta property="og:image" content="https://xuanjinzhong1101-dot.github.io/stardust-memory-tree/assets/social-preview.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"></head>`);
 
 // Keep gifts entirely local: no unsupported share endpoint or cloud upload button.
 runtime = one(runtime, 'if (!online) document.querySelector(\'[data-action="share"]\')?.remove();',

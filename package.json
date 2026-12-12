@@ -1,5 +1,6 @@
 {
   "name": "stardust-memory-tree",
+  "version": "1.0.0",
   "description": "Interactive particle Christmas tree with Live video memories, chapters, voice notes and personalized gift stories.",
   "private": true,
   "license": "MIT",
