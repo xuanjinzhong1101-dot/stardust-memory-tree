@@ -1,0 +1,500 @@
+{
+  "format": "stardust-assets-v1",
+  "files": [
+    {
+      "path": "assets/video/font.04fdfaa3de33.woff2",
+      "bytes": 70692,
+      "sha256": "04fdfaa3de33207b540a6cd1785c4eed713ac604878ac2f33b3b06ab4861971c"
+    },
+    {
+      "path": "assets/video/font.054dc5b9169a.woff2",
+      "bytes": 2712,
+      "sha256": "054dc5b9169a948b9d3b823902b05b14b0d27dbed8bb87b6cceb18e648be1c37"
+    },
+    {
+      "path": "assets/video/font.0836b02de137.woff2",
+      "bytes": 79144,
+      "sha256": "0836b02de1376165bcfa4f10ed658d7dc130839437752f12b0466555e31d5a97"
+    },
+    {
+      "path": "assets/video/font.09a539d6ae9e.woff2",
+      "bytes": 5492,
+      "sha256": "09a539d6ae9e9a1e346f680b9df73753cef5ac05218dafc123db3bb8dce72059"
+    },
+    {
+      "path": "assets/video/font.12a100b67fa6.woff2",
+      "bytes": 3548,
+      "sha256": "12a100b67fa65e970dd5f0d2caf22cd47652db4ed452db282128a64c992c60b5"
+    },
+    {
+      "path": "assets/video/font.13678c9c0375.woff2",
+      "bytes": 2808,
+      "sha256": "13678c9c0375b0607ddc8b66f61ca808d6ad9229f6466a31f2892107cb5b7f12"
+    },
+    {
+      "path": "assets/video/font.13ce93f8c9a2.woff2",
+      "bytes": 80236,
+      "sha256": "13ce93f8c9a2a3fb329ee0e12554bafce0ff40da16fd3486664f906c2a58008a"
+    },
+    {
+      "path": "assets/video/font.173433d06926.woff2",
+      "bytes": 4168,
+      "sha256": "173433d0692660e2da5f1b5a699c37644a8981e61b96369d3e437f78dcddae2b"
+    },
+    {
+      "path": "assets/video/font.17ef8fbadab1.woff2",
+      "bytes": 82728,
+      "sha256": "17ef8fbadab1e0d65e6fb217294cf87d3c7f4f2193d9493bf0838e0e1e94bf5c"
+    },
+    {
+      "path": "assets/video/font.190d2519f6b8.woff2",
+      "bytes": 2128,
+      "sha256": "190d2519f6b8051305358cce8ca646d364633afd353ff600f90efa4097be9896"
+    },
+    {
+      "path": "assets/video/font.1c2efd06dfa2.woff2",
+      "bytes": 59904,
+      "sha256": "1c2efd06dfa2eac466867cf1bdf9baf5ee4a3644976fed52d8bbea26b17dffb7"
+    },
+    {
+      "path": "assets/video/font.1f6e1df9066a.woff2",
+      "bytes": 5508,
+      "sha256": "1f6e1df9066a504751a47b24a6b9721a24db2d63886756a1c6f52b75385221d1"
+    },
+    {
+      "path": "assets/video/font.203f665d0903.woff2",
+      "bytes": 14092,
+      "sha256": "203f665d09032069870ccd678c76d17ba143637d3c39b7ac060e0412e02a8957"
+    },
+    {
+      "path": "assets/video/font.2d90c8f76b5e.woff2",
+      "bytes": 1120,
+      "sha256": "2d90c8f76b5e7b59bf20b5d2b5a314ca54506197530bbdd137b441ebb4e23fc9"
+    },
+    {
+      "path": "assets/video/font.2f536f910e13.woff2",
+      "bytes": 4504,
+      "sha256": "2f536f910e13b740ae9736ba4eafbb427de1f160c77114c7d82525e132638f38"
+    },
+    {
+      "path": "assets/video/font.2fc524cef043.woff2",
+      "bytes": 55256,
+      "sha256": "2fc524cef04364b785bdd734a20274b42d71249bf8dc25c990ffc98cc96ecf2f"
+    },
+    {
+      "path": "assets/video/font.3bb2b1222897.woff",
+      "bytes": 1704,
+      "sha256": "3bb2b1222897ab80d6ebe820feeb72ba20e8d431c589b4d54893caa65b7fe3f5"
+    },
+    {
+      "path": "assets/video/font.3d05c73f237d.woff2",
+      "bytes": 7776,
+      "sha256": "3d05c73f237da98ae7c05de098370ff0cfb07b63e08d33af11da59847005d697"
+    },
+    {
+      "path": "assets/video/font.3e1f69a20157.woff2",
+      "bytes": 39044,
+      "sha256": "3e1f69a201572cad4aabea7ccf720f093a7dbc005380b2a1b89e0b94476d3e42"
+    },
+    {
+      "path": "assets/video/font.3e55b1ccee92.woff2",
+      "bytes": 2892,
+      "sha256": "3e55b1ccee92a137e5b3bb914e97dd4e5cf67ea1b2ce2c13dc304d05ce69156f"
+    },
+    {
+      "path": "assets/video/font.3e7e6b9f05d2.woff2",
+      "bytes": 7224,
+      "sha256": "3e7e6b9f05d29616ce46ec13e43e825ca3149f76712bc54ebc8750e2b682e28f"
+    },
+    {
+      "path": "assets/video/font.3eb255133874.woff2",
+      "bytes": 4376,
+      "sha256": "3eb255133874aa2eefab7e3d2b25de230b60ae8e81a93e199fad9fd004b2118c"
+    },
+    {
+      "path": "assets/video/font.41aa5445ac47.woff2",
+      "bytes": 4884,
+      "sha256": "41aa5445ac470b498183e8d31b9066e95381eaadc5f111e40f5c46839f2912e4"
+    },
+    {
+      "path": "assets/video/font.422692ebaa86.woff2",
+      "bytes": 6668,
+      "sha256": "422692ebaa86ca8a9188abfa72be5a71b0491f86e8b01f154f63262b1ce80229"
+    },
+    {
+      "path": "assets/video/font.42dcbe302460.woff2",
+      "bytes": 63372,
+      "sha256": "42dcbe302460c332c1555e52ad330c74549a8dc652920bff342e02c5911878b9"
+    },
+    {
+      "path": "assets/video/font.43023d2109d3.woff2",
+      "bytes": 5448,
+      "sha256": "43023d2109d343fafeb21ea8b13e7e1454843700aec48883a29ae7c60cca05bd"
+    },
+    {
+      "path": "assets/video/font.46dc5723f6c3.woff2",
+      "bytes": 5144,
+      "sha256": "46dc5723f6c3def2693a3de50b03f6e61bc6f4d4092c4217dcda817e1ee72fac"
+    },
+    {
+      "path": "assets/video/font.48529be09a6e.woff2",
+      "bytes": 67500,
+      "sha256": "48529be09a6ebe1fd7c4b1bc47efe90873835cf97a4d331d1b710c6e8a8a328e"
+    },
+    {
+      "path": "assets/video/font.4c1fb77b2731.woff2",
+      "bytes": 12416,
+      "sha256": "4c1fb77b2731aa8e998c33e70ba9a6f70edc8d051432d54cd15c38126e604d52"
+    },
+    {
+      "path": "assets/video/font.4cefef8b117c.woff2",
+      "bytes": 4624,
+      "sha256": "4cefef8b117cd0739d7c4a5233fb09ef6a23a749e3eccc8e9f07cd1285831c24"
+    },
+    {
+      "path": "assets/video/font.5140f1b51e6c.woff2",
+      "bytes": 68936,
+      "sha256": "5140f1b51e6ce55f3083b42c2933bf0f9f8b820836aad402f285ec30dd3bd373"
+    },
+    {
+      "path": "assets/video/font.53c854802878.woff2",
+      "bytes": 3936,
+      "sha256": "53c85480287885249b8cdd9fa5e526c18701a1c6ddc0b4a624bb3aa6d8f4ca77"
+    },
+    {
+      "path": "assets/video/font.570a1932697b.woff2",
+      "bytes": 6612,
+      "sha256": "570a1932697bdd2a0264df556acf214748cd2298fa44c19194a8037e00afa0ef"
+    },
+    {
+      "path": "assets/video/font.5c0d01daba48.woff2",
+      "bytes": 8956,
+      "sha256": "5c0d01daba48b11e2bf83873276aa7cb26a102c17b80cdee6734ba9e904df8fa"
+    },
+    {
+      "path": "assets/video/font.5d6df6049521.woff2",
+      "bytes": 2556,
+      "sha256": "5d6df6049521184719a136e8e3f5f470738d551a4a815f37eb7ff7c94278b292"
+    },
+    {
+      "path": "assets/video/font.5dc4760ebd48.woff2",
+      "bytes": 5176,
+      "sha256": "5dc4760ebd48c03f0cbccefe35f473b67e9a2ac357f1bf1c55f957db6c5004a3"
+    },
+    {
+      "path": "assets/video/font.6356ba899912.woff2",
+      "bytes": 5568,
+      "sha256": "6356ba899912a9e882d19b35b0eafb5cb3347692941349fa4c18f7b6e64e28ff"
+    },
+    {
+      "path": "assets/video/font.6887f3542b8d.woff2",
+      "bytes": 47436,
+      "sha256": "6887f3542b8dd77e145bd114491d25484ccc96270e6e4c8689a3ea138d1daa53"
+    },
+    {
+      "path": "assets/video/font.696a30c4593c.woff2",
+      "bytes": 9520,
+      "sha256": "696a30c4593c69dfde554bc4f5ff47d12d33c25ae7b225c7094e4b7cf9abd30f"
+    },
+    {
+      "path": "assets/video/font.6b3df5e25946.woff",
+      "bytes": 1464,
+      "sha256": "6b3df5e25946041867cd65bb8580046ba086e604a6eea11cc35c7503f7dcea03"
+    },
+    {
+      "path": "assets/video/font.6b7024b6a24f.woff2",
+      "bytes": 71992,
+      "sha256": "6b7024b6a24f7a3f125faaa0a291966923bb9670fbaab817aa7d4879cb901722"
+    },
+    {
+      "path": "assets/video/font.6d10a60a4fe4.woff2",
+      "bytes": 7504,
+      "sha256": "6d10a60a4fe4f0c08876d67ecdbbf125e386a6e19e4de1c50f7e64f3a1a20b4b"
+    },
+    {
+      "path": "assets/video/font.6ec790bd770b.woff2",
+      "bytes": 11704,
+      "sha256": "6ec790bd770be687bb0d5323bf1221fcadc702b378415da0860576220805da81"
+    },
+    {
+      "path": "assets/video/font.6f3d95e75329.woff2",
+      "bytes": 4788,
+      "sha256": "6f3d95e75329a7f856abc82b92ff133f0c6e7c5082e8b0c17243c689e1aa21bc"
+    },
+    {
+      "path": "assets/video/font.6f4e12db67b4.woff2",
+      "bytes": 3800,
+      "sha256": "6f4e12db67b4d71f3ec6c5cd92534fbb3166d576016da971e13a05e2c89cc8ce"
+    },
+    {
+      "path": "assets/video/font.723a824fd8f3.woff2",
+      "bytes": 57056,
+      "sha256": "723a824fd8f37ed8cd86c5fa1b286ff53776d34394d0d9512117ff2f1cc7bb0e"
+    },
+    {
+      "path": "assets/video/font.72a82d9a0693.woff2",
+      "bytes": 76504,
+      "sha256": "72a82d9a06939a51ee228307fa35d1277d35ad97bba2258bed24c27ddefe5bb5"
+    },
+    {
+      "path": "assets/video/font.745959a4ad82.woff",
+      "bytes": 2272,
+      "sha256": "745959a4ad829fb0881c7a90236fa324a2750e9b79c16c1014feaa65875501c9"
+    },
+    {
+      "path": "assets/video/font.74d4bce21741.woff2",
+      "bytes": 77776,
+      "sha256": "74d4bce21741e0bbe3c5e52a8b710d619df0b98fdd0b4a9cd164d1290b1b06e7"
+    },
+    {
+      "path": "assets/video/font.7717d47f56d0.woff2",
+      "bytes": 7088,
+      "sha256": "7717d47f56d0e0cf28db9a4460635f09f63cd6f83a763e05e3415d38973ae510"
+    },
+    {
+      "path": "assets/video/font.7e091043c52d.woff2",
+      "bytes": 3160,
+      "sha256": "7e091043c52d94acaec67e0942814d479d33472fcf4217df641eb3a23bee1084"
+    },
+    {
+      "path": "assets/video/font.85d27449afbc.woff2",
+      "bytes": 75872,
+      "sha256": "85d27449afbc4f5b3d2a658e3272130990d24b1a98ed58b0dae7f6319029494c"
+    },
+    {
+      "path": "assets/video/font.8979a3094d12.woff2",
+      "bytes": 6944,
+      "sha256": "8979a3094d12714ae630b6814c0f3b5dcd182363ce8285ed61fdbcae70c602b3"
+    },
+    {
+      "path": "assets/video/font.8a4cea460745.woff2",
+      "bytes": 283024,
+      "sha256": "8a4cea4607453c8ee0bad56c04652f1b4c0e80b467efecd53f4f5288a9a2daad"
+    },
+    {
+      "path": "assets/video/font.8b10a82679ba.woff2",
+      "bytes": 6004,
+      "sha256": "8b10a82679ba94d9214ec874d4b660145c36d9d039e85c880408f024eecb8ad4"
+    },
+    {
+      "path": "assets/video/font.916e405c6338.woff2",
+      "bytes": 77108,
+      "sha256": "916e405c6338792f3e2bfb835d944fb0e12387d7e7c51b646047d6b9d9c2c581"
+    },
+    {
+      "path": "assets/video/font.933704358d9c.woff2",
+      "bytes": 6260,
+      "sha256": "933704358d9c6a5acd33c9fc859f57d1a38908ed3bca190815f9d8faa52435fe"
+    },
+    {
+      "path": "assets/video/font.93ef45592484.woff2",
+      "bytes": 4280,
+      "sha256": "93ef45592484e4721aa896cc75ec8fd059e4213af5aeace75ce830db05cd111e"
+    },
+    {
+      "path": "assets/video/font.94f638462fea.woff2",
+      "bytes": 11096,
+      "sha256": "94f638462feae649385565ed4a1156e091f7071387656d5cccf9ee0c5caedd7e"
+    },
+    {
+      "path": "assets/video/font.974c158ae8ee.woff2",
+      "bytes": 4100,
+      "sha256": "974c158ae8ee7991e01c9f989027455613d084674f66d83d0d3784dfe172bc07"
+    },
+    {
+      "path": "assets/video/font.9a8c625bf78a.woff2",
+      "bytes": 812,
+      "sha256": "9a8c625bf78a9b7c94b39c7c59cee9d5ccfd06357a45c5f027d1655b7db32115"
+    },
+    {
+      "path": "assets/video/font.9b79a1e4081c.woff2",
+      "bytes": 5280,
+      "sha256": "9b79a1e4081c6803ba367c7d045bc4ed2ca0fa6b0ea6c899c3a7df8a64af828b"
+    },
+    {
+      "path": "assets/video/font.9c8978dbb48e.woff2",
+      "bytes": 10516,
+      "sha256": "9c8978dbb48e60667b45d1f61ba1c9eff4f074f1e1dbc3c0452d613a36c82b41"
+    },
+    {
+      "path": "assets/video/font.a4754278ed19.woff2",
+      "bytes": 7132,
+      "sha256": "a4754278ed19a468c65faad50de686410b92810de455a79aa6ab241926c73764"
+    },
+    {
+      "path": "assets/video/font.a484100c4369.woff2",
+      "bytes": 5580,
+      "sha256": "a484100c436961c968e34e7fcdb89e81cad253d7a39db0915a8326d87185286e"
+    },
+    {
+      "path": "assets/video/font.a5d60b465c33.woff2",
+      "bytes": 4656,
+      "sha256": "a5d60b465c339d4b85d58c0b1416c178376fd9eb07ca491acde176edfac5e9a3"
+    },
+    {
+      "path": "assets/video/font.a7e692ee9b4a.woff2",
+      "bytes": 78476,
+      "sha256": "a7e692ee9b4a2ff74bfb64a283109848365949d5ec7d027cf2680873498d61fa"
+    },
+    {
+      "path": "assets/video/font.a941c3feb7aa.woff2",
+      "bytes": 8848,
+      "sha256": "a941c3feb7aa50080815c8015f1a7c7865e453459832919f8b59d0857ec5295c"
+    },
+    {
+      "path": "assets/video/font.b2d394f3471f.woff",
+      "bytes": 1676,
+      "sha256": "b2d394f3471f7cad42865c82c16ea1a8be099ea2c2b430926cdfa684b7fa9438"
+    },
+    {
+      "path": "assets/video/font.b469c5b50463.woff2",
+      "bytes": 1300,
+      "sha256": "b469c5b504638abf635f6c3d55e899d6ca7d585951fe087fa6f77b2f5959efe3"
+    },
+    {
+      "path": "assets/video/font.b6f8c9e7a0e3.woff2",
+      "bytes": 5592,
+      "sha256": "b6f8c9e7a0e3c4c9ecb4da4a46bbd695994949a0a96b14d015b91b8d1e5c9682"
+    },
+    {
+      "path": "assets/video/font.b7c4805ac900.woff2",
+      "bytes": 56576,
+      "sha256": "b7c4805ac9004d7a1cd43f509bbac4b866a21565de9164a07f1d81e13396a90c"
+    },
+    {
+      "path": "assets/video/font.c298eccce5b8.woff",
+      "bytes": 1496,
+      "sha256": "c298eccce5b809b7635fd817cd9146d3bfa8da9a37fd9c12845f886c93a8e985"
+    },
+    {
+      "path": "assets/video/font.c629801e2b36.woff2",
+      "bytes": 3028,
+      "sha256": "c629801e2b364a4f6b18cbabee33f9378b9a06f87d1252561bfb0d7f813c07b3"
+    },
+    {
+      "path": "assets/video/font.cb2682ac3573.woff2",
+      "bytes": 6840,
+      "sha256": "cb2682ac357336e76fd29e2c92eed73d0ab06d35e5c93803c1beff0ad328fffd"
+    },
+    {
+      "path": "assets/video/font.cd6c349c193c.woff2",
+      "bytes": 5740,
+      "sha256": "cd6c349c193c01ecb43d11c4ac0de0841bfaacbec0d1513ab4bdf9e515dca046"
+    },
+    {
+      "path": "assets/video/font.cdc2f612573b.woff2",
+      "bytes": 4860,
+      "sha256": "cdc2f612573b732e809b67b278f8dd0a9ee3b0e3e3806c2f7a83feade3798934"
+    },
+    {
+      "path": "assets/video/font.d0a6af9a6aac.woff2",
+      "bytes": 8252,
+      "sha256": "d0a6af9a6aac0d693f455d7fec251321b2aac35757e84618788cd0b36ebc4010"
+    },
+    {
+      "path": "assets/video/font.d3e2cacad88a.woff2",
+      "bytes": 8144,
+      "sha256": "d3e2cacad88ae0b31b2c53dd5013da7e055abcfb4da4d2b4451fa86efc02e124"
+    },
+    {
+      "path": "assets/video/font.d4152bc7ce92.woff2",
+      "bytes": 2164,
+      "sha256": "d4152bc7ce924a751d29344d8a8d1ade5094604a1692a022358de0e0b197a72e"
+    },
+    {
+      "path": "assets/video/font.dd3f93f63245.woff2",
+      "bytes": 7612,
+      "sha256": "dd3f93f63245440e608ac35879ff3b4d960df6620e1ff1d505561c6018fb0071"
+    },
+    {
+      "path": "assets/video/font.df23340e4d96.woff2",
+      "bytes": 3424,
+      "sha256": "df23340e4d960f26c1ffadf098315fe679c0e316f08efd8614921f6bbfe1bff4"
+    },
+    {
+      "path": "assets/video/font.dfb4984d2bc8.woff2",
+      "bytes": 74892,
+      "sha256": "dfb4984d2bc82d6a5c7b1e18ad6cf9fb428594d049a368ba9854fd66a4d858ab"
+    },
+    {
+      "path": "assets/video/font.e54e61511ebe.woff2",
+      "bytes": 2400,
+      "sha256": "e54e61511ebeab3e6fddc8ae01e83d9d35b9fc5b883227ae384ec0cf804b8ca5"
+    },
+    {
+      "path": "assets/video/font.e6280a6a07b3.woff2",
+      "bytes": 68284,
+      "sha256": "e6280a6a07b339f01fef9538d6eb8540b9b1b066e51b4d654960b7b445b39e73"
+    },
+    {
+      "path": "assets/video/font.e8a8fd73c0cd.woff2",
+      "bytes": 6296,
+      "sha256": "e8a8fd73c0cd7e4346e31ba178516a5e84658d2ea026412993770e7af36e9a38"
+    },
+    {
+      "path": "assets/video/font.ec1aa8e9af1f.woff2",
+      "bytes": 3312,
+      "sha256": "ec1aa8e9af1f89467bdff7858b64edabedc0f2087d61add1da2156b9a5037e2e"
+    },
+    {
+      "path": "assets/video/font.ef9d4d6980a4.woff2",
+      "bytes": 1544,
+      "sha256": "ef9d4d6980a4e5e5d10e95b456b15fddaf7d5dc8f508832b8e57eab73ac68b23"
+    },
+    {
+      "path": "assets/video/font.f1360830980f.woff2",
+      "bytes": 5104,
+      "sha256": "f1360830980fa19e4b78487f13f6b3fe9dda3a8a951b4bfe50d5dcfa3ecd7fc5"
+    },
+    {
+      "path": "assets/video/font.f1a07279122d.woff2",
+      "bytes": 3652,
+      "sha256": "f1a07279122db8d09f2bd6761094f6668786bcdcb5961ae15782effc8a37e00a"
+    },
+    {
+      "path": "assets/video/font.f2a7431ba76a.woff2",
+      "bytes": 7616,
+      "sha256": "f2a7431ba76aa0a5f86efc4eede5852cbe29c9cfb13473176dd117dded4b2c52"
+    },
+    {
+      "path": "assets/video/font.f83b32c0f84c.woff2",
+      "bytes": 8252,
+      "sha256": "f83b32c0f84c562afaa49527197934c50c09d95dc564d278474259ff4e3db32c"
+    },
+    {
+      "path": "assets/video/font.f966db9512e1.woff2",
+      "bytes": 6316,
+      "sha256": "f966db9512e11ec4bc6065bfd9d9bad9993f07f40702f8281d39a3bc810b0d4b"
+    },
+    {
+      "path": "assets/video/font.fc8e96c114f0.woff2",
+      "bytes": 2080,
+      "sha256": "fc8e96c114f01ed69e560d0e98701acba999dca61db7c2b539661f98a1acd276"
+    },
+    {
+      "path": "assets/video/gesture.662c9896cba1.js",
+      "bytes": 157093,
+      "sha256": "662c9896cba19898500a70564d39080f666e7eedfdaf631a6adb4eebae9ce02a"
+    },
+    {
+      "path": "assets/video/gl.489ad3491283.js",
+      "bytes": 1019,
+      "sha256": "489ad3491283a26b43a8e85e42015eae222a756b01a7f0c9e987e1136320d98c"
+    },
+    {
+      "path": "assets/video/xmas-asset-0.996c7f9e80bb.lzma",
+      "bytes": 69459,
+      "sha256": "996c7f9e80bb37a31d839a5bf712772a356e2e888a1c4b5426ad0603d1589ce6"
+    },
+    {
+      "path": "assets/video/xmas-asset-1.8775e4f3a52a.lzma",
+      "bytes": 2744021,
+      "sha256": "8775e4f3a52a4817bfd49f73f44dbc5824ac80d4f0b893531a6feb085a002264"
+    },
+    {
+      "path": "assets/video/xmas-asset-2.f4d321caa887.lzma",
+      "bytes": 5527145,
+      "sha256": "f4d321caa88784836c75327a891518db440e2814b7ce96ce7ec908e6d3cd029c"
+    }
+  ]
+}

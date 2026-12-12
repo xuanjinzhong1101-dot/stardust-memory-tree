@@ -1,0 +1,19 @@
+{
+  "name": "stardust-memory-tree",
+  "description": "Interactive particle Christmas tree with Live video memories, chapters, voice notes and personalized gift stories.",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xuanjinzhong1101-dot/stardust-memory-tree.git"
+  },
+  "scripts": {
+    "build": "node scripts/build-video.mjs",
+    "build:file": "node scripts/build-video.mjs",
+    "build:pages": "node scripts/prepare-pages.mjs",
+    "package:prepare": "node scripts/prepare-release.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,56 @@
+# Python venv (leftover, not used by this project)
+venv/
+__pycache__/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node
+node_modules/
+.local-server/
+dist/
+release/
+.env
+.env.*
+!.env.example
+*.log
+*.zip
+*.7z
+*.bak
+# Exported gifts can contain private photos, video, audio and letters.
+merry-christmas-*.html
+*-gift.html
+*-礼物.html
+gift-*.html
+
+# Publish only the customized application, not the previous legacy app.
+classic.html
+assets/og-image.png
+assets/stardust-file.css
+assets/stardust-file.js
+css/style.css
+js/capture.js
+js/config.js
+js/demo.js
+js/gestures.js
+js/hand-worker.js
+js/main.js
+js/particle.js
+js/photos.js
+js/scene.js
+js/snow.js
+js/tree.js
+js/ui.js
+js/utils.js
+vendor/three/
+vendor/mediapipe/
+vendor/fonts/
+images/
+
+# Personal photos — keep the folder, ignore its contents
+images/*
+!images/.gitkeep
+!images/manifest.example.json
